@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coca-Cola Holiday Banner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/banner.css">
+<link rel="stylesheet" href="css/bottle.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/particles.css">
+</head>
+<body>
+
+<a href="#" class="banner" target="_blank" role="img" aria-label="Coca-Cola Holiday Banner">
+
+  <div class="background"></div>
+
+  <div class="bokeh-container">
+    <div class="bokeh" style="--bokeh-size: 80px; --bokeh-opacity: 0.25; top: 8%; left: 15%; --bokeh-min: 0.1; --bokeh-max: 0.3; --bokeh-duration: 5s;"></div>
+    <div class="bokeh" style="--bokeh-size: 120px; --bokeh-opacity: 0.15; top: 22%; left: 72%; --bokeh-min: 0.08; --bokeh-max: 0.2; --bokeh-duration: 7s;"></div>
+    <div class="bokeh" style="--bokeh-size: 60px; --bokeh-opacity: 0.3; top: 15%; left: 55%; --bokeh-min: 0.15; --bokeh-max: 0.35; --bokeh-duration: 4s;"></div>
+    <div class="bokeh" style="--bokeh-size: 90px; --bokeh-opacity: 0.2; top: 35%; left: 10%; --bokeh-min: 0.1; --bokeh-max: 0.25; --bokeh-duration: 6s;"></div>
+    <div class="bokeh" style="--bokeh-size: 50px; --bokeh-opacity: 0.35; top: 5%; left: 80%; --bokeh-min: 0.2; --bokeh-max: 0.4; --bokeh-duration: 3s;"></div>
+    <div class="bokeh" style="--bokeh-size: 70px; --bokeh-opacity: 0.2; top: 40%; left: 85%; --bokeh-min: 0.1; --bokeh-max: 0.25; --bokeh-duration: 5s;"></div>
+    <div class="bokeh" style="--bokeh-size: 40px; --bokeh-opacity: 0.3; top: 12%; left: 38%; --bokeh-min: 0.15; --bokeh-max: 0.35; --bokeh-duration: 4s;"></div>
+  </div>
+
+  <div class="vignette"></div>
+
+  <div class="snow-ground">
+    <div class="snow-mound" style="width: 60px; height: 12px; left: 20%;"></div>
+    <div class="snow-mound" style="width: 40px; height: 8px; left: 60%;"></div>
+    <div class="snow-mound" style="width: 30px; height: 6px; left: 85%;"></div>
+  </div>
+
+  <div class="glow-halo"></div>
+
+  <div class="bottle-container">
+    <svg class="bottle" viewBox="0 0 100 220" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#E61A27"/>
+          <stop offset="100%" stop-color="#8B0000"/>
+        </linearGradient>
+        <linearGradient id="glassHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="rgba(255,255,255,0.2)" />
+          <stop offset="50%" stop-color="rgba(255,255,255,0.05)" />
+          <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+        </linearGradient>
+        <clipPath id="bottleClip">
+          <path d="M50 2 C44 2 42 6 42 10 L42 28 C38 30 34 34 32 40 C28 52 24 56 22 70 C20 84 22 96 24 110 C26 124 28 180 28 195 C28 205 36 218 50 218 C64 218 72 205 72 195 C72 180 74 124 76 110 C78 96 80 84 78 70 C76 56 72 52 68 40 C66 34 62 30 58 28 L58 10 C58 6 56 2 50 2 Z"/>
+        </clipPath>
+        <clipPath id="labelClip">
+          <rect x="28" y="90" width="44" height="50" rx="3"/>
+        </clipPath>
+      </defs>
+
+      <path class="bottle-body" d="M50 2 C44 2 42 6 42 10 L42 28 C38 30 34 34 32 40 C28 52 24 56 22 70 C20 84 22 96 24 110 C26 124 28 180 28 195 C28 205 36 218 50 218 C64 218 72 205 72 195 C72 180 74 124 76 110 C78 96 80 84 78 70 C76 56 72 52 68 40 C66 34 62 30 58 28 L58 10 C58 6 56 2 50 2 Z" fill="url(#bottleGrad)"/>
+
+      <rect class="glass-highlight" x="26" y="40" width="14" height="130" rx="4" fill="url(#glassHighlight)" clip-path="url(#bottleClip)"/>
+
+      <rect class="bottle-gleam" x="30" y="40" width="30" height="130" rx="4" fill="rgba(255,255,255,0.25)" clip-path="url(#bottleClip)"/>
+
+      <rect class="label-area" x="28" y="90" width="44" height="50" rx="3" fill="#FFF8F0"/>
+
+      <text class="label-wordmark" x="50" y="122" text-anchor="middle" fill="#E61A27" font-family="Lora" font-weight="700" font-style="italic" font-size="11" clip-path="url(#labelClip)">Coca-Cola</text>
+
+      <rect class="cap" x="44" y="0" width="12" height="8" rx="2" fill="#FFD700"/>
+
+      <ellipse class="condensation" cx="38" cy="80" rx="2" ry="1.5" fill="rgba(255,255,255,0.25)"/>
+      <ellipse class="condensation" cx="55" cy="100" rx="1.5" ry="1" fill="rgba(255,255,255,0.2)"/>
+      <ellipse class="condensation" cx="45" cy="130" rx="2" ry="1.5" fill="rgba(255,255,255,0.25)"/>
+      <ellipse class="condensation" cx="60" cy="75" rx="1" ry="1.5" fill="rgba(255,255,255,0.2)"/>
+      <ellipse class="condensation" cx="35" cy="110" rx="1.5" ry="1" fill="rgba(255,255,255,0.2)"/>
+      <ellipse class="condensation" cx="52" cy="145" rx="2" ry="1" fill="rgba(255,255,255,0.25)"/>
+    </svg>
+  </div>
+
+  <div class="snowflakes-container" id="snowflakes"></div>
+
+  <div class="stars-container">
+    <div class="star" style="top: 18%; left: 10%; --star-size: 8px; --star-duration: 10s; --star-flicker: 2.5s;"></div>
+    <div class="star" style="top: 12%; left: 75%; --star-size: 12px; --star-duration: 12s; --star-flicker: 3s;"></div>
+    <div class="star" style="top: 25%; left: 85%; --star-size: 6px; --star-duration: 8s; --star-flicker: 2s;"></div>
+    <div class="star" style="top: 30%; left: 5%; --star-size: 10px; --star-duration: 14s; --star-flicker: 2.5s;"></div>
+    <div class="star" style="top: 8%; left: 45%; --star-size: 7px; --star-duration: 11s; --star-flicker: 2s;"></div>
+  </div>
+
+  <div class="headline">
+    <div class="headline-line line-1">The holiday</div>
+    <div class="headline-line line-2">is always</div>
+    <div class="headline-line line-3">Coca‑Cola</div>
+  </div>
+
+  <div class="logo">
+    <span class="logo-text">Coca-Cola</span>
+  </div>
+
+  <div class="legal">© 2026 The Coca-Cola Company</div>
+
+  <div class="border"></div>
+
+</a>
+
+<script src="js/snowflakes.js"></script>
+<script src="js/timeline.js"></script>
+
+</body>
+</html>

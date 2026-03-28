@@ -1,0 +1,116 @@
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes bokehPop {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: var(--bokeh-opacity); }
+}
+
+@keyframes bokehPulse {
+  0% { transform: scale(0.9); opacity: var(--bokeh-min); }
+  100% { transform: scale(1.1); opacity: var(--bokeh-max); }
+}
+
+@keyframes snowfall {
+  0% { transform: translateY(-10px) translateX(0); opacity: 0; }
+  5% { opacity: 1; }
+  95% { opacity: 1; }
+  100% { transform: translateY(260px) translateX(0); opacity: 0; }
+}
+
+@keyframes snowfallDrift {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(var(--drift)); }
+  50% { transform: translateX(calc(var(--drift) * -0.5)); }
+  75% { transform: translateX(var(--drift)); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes bottleRise {
+  from { transform: translateY(80px) scale(0.85); }
+  to { transform: translateY(0) scale(1); }
+}
+
+@keyframes labelAppear {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes gleamSweep {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(200%); }
+}
+
+@keyframes glowPulse {
+  0% { opacity: 0.6; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 0.9; transform: translate(-50%, -50%) scale(1.05); }
+  100% { opacity: 0.6; transform: translate(-50%, -50%) scale(1); }
+}
+
+@keyframes starAppear {
+  from { transform: scale(0) rotate(0deg); opacity: 0; }
+  to { transform: scale(1) rotate(180deg); opacity: 1; }
+}
+
+@keyframes starRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes starFlicker {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@keyframes headlineSlide {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes textGlow {
+  from { text-shadow: 2px 2px 8px rgba(0,0,0,0.5); }
+  to { text-shadow: 2px 2px 8px rgba(0,0,0,0.5), 0 0 20px rgba(255,215,0,0.4); }
+}
+
+@keyframes logoRise {
+  from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+@keyframes logoShimmer {
+  from { background-position: -200%; }
+  to { background-position: 200%; }
+}
+
+@keyframes sparkleFlash {
+  0% { transform: scale(1) rotate(var(--rotation, 0deg)); opacity: 0.6; }
+  50% { transform: scale(1.3) rotate(calc(var(--rotation, 0deg) + 180deg)); opacity: 1; }
+  100% { transform: scale(1) rotate(calc(var(--rotation, 0deg) + 360deg)); opacity: 0.6; }
+}
+
+@keyframes dimBackground {
+  from { opacity: 1; }
+  to { opacity: 0.9; }
+}
+
+@keyframes condensationFade {
+  from { opacity: 0; }
+  to { opacity: 0.25; }
+}
+
+@keyframes bottleSlide {
+  from { transform: translate(-50%, -45%) translateX(0); }
+  to { transform: translate(-50%, -45%) translateX(-55px); }
+}
+
+@keyframes glowSlide {
+  from { transform: translate(-50%, -50%); }
+  to { transform: translate(-50%, -50%) translateX(-55px); }
+}

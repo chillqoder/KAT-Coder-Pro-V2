@@ -1,0 +1,39 @@
+.bottle {
+  width: 70px;
+  height: 160px;
+  filter: drop-shadow(2px 4px 8px rgba(0,0,0,0.4));
+  will-change: transform;
+}
+
+.bottle-body {
+  will-change: fill;
+}
+
+.glass-highlight {
+  will-change: opacity;
+}
+
+.bottle-gleam {
+  will-change: transform;
+  transform: translateX(-100%);
+}
+
+.label-area {
+  will-change: opacity, transform;
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.label-wordmark {
+  will-change: opacity;
+  opacity: 0;
+}
+
+.cap {
+  will-change: transform;
+}
+
+.condensation {
+  will-change: opacity;
+  opacity: 0;
+}
